@@ -1,4 +1,6 @@
-import { Linkedin, Mail, User, Zap } from "lucide-react";
+import { Download, File, Linkedin, Mail, User, Zap } from "lucide-react";
+
+import type { StaticImageData } from "next/image";
 import {
   appDevIcon,
   aqua,
@@ -20,6 +22,8 @@ import {
   facebook,
   figmaIcon,
   framerIcon,
+  fivestars,
+  ceegas,
   frontendIcon,
   gitLogo,
   graphicDesignIcon,
@@ -103,9 +107,9 @@ export const socialLists: socialListsTypes[] = [
   },
   {
     id: 2,
-    title: "Github",
-    icon: <Github size={22} />,
-    link: "https://www.github.com/bryandevs1",
+    title: "Resume",
+    icon: <File size={22} />,
+    link: "/resume.pdf",
   },
 ];
 
@@ -169,7 +173,7 @@ export const counterLists: counterListsType[] = [
 export const myExperience: myExperienceTypes[] = [
   {
     id: 1,
-    year: "2025 - Present",
+    year: "2025",
     title: "Frontend Developer",
     company: "CyberSpace Limited",
     label: "Fintech Firm",
@@ -308,6 +312,28 @@ export const myServices: myServicesTypes[] = [
 ];
 
 export const myShowCases: myShowCasesTypes[] = [
+  {
+    id: 1,
+    title: "Ceegas",
+    description:
+      "Your one-stop shop for premium gas and gas-related products. Quality and safety for your home and business.",
+    link: "ceegas.store",
+    type: "Gas Supply & Equipment Store",
+    theme: "Light",
+    pages: 5,
+    image: ceegas,
+  },
+  {
+    id: 2,
+    title: "5Stars Football League",
+    description:
+      "The ultimate football league experience! Join the competition, watch live matches, and support your favorite teams.",
+    link: "5starsteams.com",
+    type: "Football League",
+    theme: "Dark",
+    pages: 5,
+    image: fivestars,
+  },
   {
     id: 1,
     title: "Payv3rse",

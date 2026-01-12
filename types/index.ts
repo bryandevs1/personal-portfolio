@@ -42,7 +42,7 @@ export interface myStackTypes {
   id: number;
   title: string;
   description: string;
-  logo: string;
+  logo: StaticImageData;
   link: string;
 }
 
@@ -50,7 +50,7 @@ export interface myServicesTypes {
   id: number;
   title: string;
   description: string;
-  icon: string;
+  icon: StaticImageData | string;
   link: string;
 }
 export interface myShowCasesTypes {

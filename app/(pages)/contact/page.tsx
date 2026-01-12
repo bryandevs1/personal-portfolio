@@ -4,7 +4,7 @@ import { emailIcon, questionMarkIcon, calendarIcon } from "@/app/assets/assets";
 import SectionHeading from "@/components/SectionHeading";
 import { faqData } from "@/data";
 import Button from "@/components/ui/Button";
-import { Calendar1, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
 import ContactForm from "@/components/ContactForm/ContactForm";
 import FAQ from "@/components/FAQ/FAQ";
 import ScheduleButton from "@/components/ui/ScheduleButton";
@@ -36,8 +36,7 @@ export default function ContactPage() {
                 icon={<Mail size={18} />}
                 title="Email Me"
               />
-             <ScheduleButton icon={calendarIcon} label="Schedule call" />
- 
+              <ScheduleButton icon={calendarIcon} label="Schedule call" />
             </div>
           </div>
         </SectionHeading>

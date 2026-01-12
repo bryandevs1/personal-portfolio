@@ -1,10 +1,9 @@
 "use client";
 import React from "react";
 import SectionHeading from "./SectionHeading";
-import { locationIcon, starLig, XLogo } from "@/app/assets/assets";
+import { locationIcon, starLig } from "@/app/assets/assets";
 import { testimonials } from "@/data";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 
 export default function Testimonials() {

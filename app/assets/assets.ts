@@ -1,6 +1,7 @@
 import AvatarMe from "@assets/mee.png";
 import handGif from "@assets/handGif.svg";
-
+import fivestars from "@assets/5stars.png";
+import ceegas from "@assets/ceegas.png";
 import discord from "@assets/discord.svg";
 import dribble from "@assets/dribble.svg";
 import pinterest from "@assets/pinterest.svg";
@@ -90,6 +91,8 @@ export {
   chevronLogo,
   payverseLogo,
   handGif,
+  ceegas,
+  fivestars,
   discord,
   twitter,
   youtube,

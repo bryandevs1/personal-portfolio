@@ -1,5 +1,4 @@
 import React from 'react'
-import ThemeSwitcher from '../ui/ThemeSwitcher'
 
 export default function Footer() {
     return (
